@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato de Fellipe Wilbert</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <a class="logo" href="index.html">FW</a>
+    <ul>
+      <li><a href="index.html">Sobre mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a class="active" href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <h1>Entre em contato comigo</h1>
+    <p><strong>Email:</strong> fellipewilbert772@gmail.com</p>
+    <p><strong>whats:</strong> 41995540967</p>
+    <p><strong>instagram:</strong> @Fellipe wilbert</p>
+    <p>Formulário visual (demonstração). Não envia de verdade apenas para cumprir os requisitos da minha atividade.</p>
+  </header>
+
+  <main class="container">
+    <!-- Formulário apenas visual para cumprir o requisito -->
+    <form class="form">
+      <!-- Usei 'label for' + 'id' para acessibilidade básica e ficar mais de boa de entender  -->
+      <label for="nome">Nome</label>
+      <input id="nome" type="text" placeholder="Seu nome" required>
+
+      <label for="email">E-mail</label>
+      <input id="email" type="email" placeholder="seuemail@exemplo.com" required>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" rows="6" placeholder="Escreva sua mensagem"></textarea>
+
+      <!-- Botão não envia; é apenas visual -->
+      <button type="button" aria-label="Enviar mensagem (demonstração)">Enviar</button>
+    </form>
+    <p class="small">*Este formulário é apenas ilustrativo (sem backend).</p>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; 2025 Fellipe Wilbert</small>
+  </footer>
+</body>
+</html>
